@@ -1,0 +1,10 @@
+# ninja log v5
+0	30882	1735206684334499329	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/ball_query.o	c0a0e6ecabdb1719
+3	31657	1735206685110501003	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/interpolate.o	3c2bc571e0118760
+2	32342	1735206685798502487	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/group_points.o	f8302703cea7996
+1	32412	1735206685870502642	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/sampling.o	707b60025ecafc48
+2	39798	1735206693250518559	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/bindings.o	65d4d4035c5820de
+1	57374	1735206710818556455	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/ball_query_gpu.o	3b2a3e43feacb37c
+3	57762	1735206711206557292	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/group_points_gpu.o	7e587dcd46a0f080
+4	59633	1735206713058561288	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/interpolate_gpu.o	e32541f0a7e05ad5
+4	62789	1735206716210568088	/home/wanghao/Models/SnowflakeNet-main/models/pointnet2_ops_lib/build/temp.linux-x86_64-cpython-37/pointnet2_ops/_ext-src/src/sampling_gpu.o	fd478710e9393f95

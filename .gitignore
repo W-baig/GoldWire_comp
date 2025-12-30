@@ -1,0 +1,6 @@
+build/*
+!build/.gitkeep
+data/
+third_party/
+output/
+*.pyc

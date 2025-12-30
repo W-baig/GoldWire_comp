@@ -1,0 +1,10 @@
+# ninja log v7
+15	16318	7833302986395295	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/group_points.obj	5ab5c22489fb36af
+18	16538	7833302986425252	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/interpolate.obj	25fd333eed44528
+2	18114	7833302986275495	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/ball_query.obj	15d2421fc83b3773
+22	18432	7833302986465185	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/sampling.obj	3a47230b777d9f70
+13	19498	7833302986375330	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/bindings.obj	26f5498d0eb18d90
+16	70419	7833302986415263	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/group_points_gpu.obj	6224b4bee83f5ddb
+11	70625	7833302986355361	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/ball_query_gpu.obj	d52334f2f9fe488e
+20	71028	7833302986445213	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/interpolate_gpu.obj	7b53789fa44c970a
+24	73570	7833302986485152	D:/GoldWireComp/GoldWire_Comp_v2.3/python/models/pointnet2_ops_lib/build/temp.win-amd64-cpython-38/Release/pointnet2_ops/_ext-src/src/sampling_gpu.obj	99975f4929ca2ab4

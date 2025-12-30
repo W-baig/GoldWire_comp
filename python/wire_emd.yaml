@@ -1,0 +1,21 @@
+dataset:
+  name: CompletionWire
+  n_points: 2048
+
+model:
+  dim_feat: 512
+  up_factors: [1, 2, 2]
+  num_pc: 256
+  num_p0: 512
+  bounding: True
+  radius: 1.0
+
+test:
+  split: val
+  batch_size: 1
+  num_workers: 1
+  gpu: [1]
+  loss_func: emd
+  model_path: ../weight/ckpt-best-pure.pth   # 无噪声情景下补全
+  # model_path: ../weight/ckpt-best-noise.pth  # 有噪声情景下补全
+  output_folder: ../output
